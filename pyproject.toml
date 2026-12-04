@@ -1,0 +1,9 @@
+[project]
+name = "kino"
+version = "1.0.0"
+description = "Offline libmpv desktop media player with dual-mode headless + live-control MCP server"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
